@@ -1,0 +1,13 @@
+NOTICE
+
+This entry implements Herbert Kociemba's two-phase algorithm for the 3x3x3
+cube. The coordinate system, move tables, pruning tables and search structure
+follow cubejs (https://github.com/ldez/cubejs), which is MIT-licensed:
+
+  Copyright (c) 2013-2017 Petri Lehtinen
+  Copyright (c) 2018 Ludovic Fernandez
+
+The code in cubie.mjs and solver.mjs was written for this entry; it is not a
+copy of cubejs, but the algorithm it implements is Kociemba's and the table
+construction follows cubejs's. The house baseline shipped in the competition
+kit is itself derived from cubejs and carries the same attribution.
